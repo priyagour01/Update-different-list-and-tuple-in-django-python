@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task Form</title>
+</head>
+<body>
+
+<h2>Task Form</h2>
+
+<form method="post">
+    {% csrf_token %}
+    
+    <p>
+        {{ form.title.label }}<br>
+        {{ form.title }}
+    </p>
+
+    <p>
+        {{ form.description.label }}<br>
+        {{ form.description }}
+    </p>
+
+    <p>
+        {{ form.status.label }}<br>
+        {{ form.status }}
+    </p>
+
+    <button type="submit">Save</button>
+    <a href="{% url 'task_list' %}">Back</a>
+</form>
+
+</body>
+</html>
